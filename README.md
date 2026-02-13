@@ -19,6 +19,8 @@ body {
 }
 
 .container {
+  position: relative;
+  z-index: 2;
   background: white;
   padding: 30px;
   border-radius: 20px;
@@ -59,6 +61,8 @@ button:hover {
   display: flex;
   justify-content: space-around;
   animation: float 3s ease-in-out infinite alternate;
+  pointer-events: none;
+  z-index: 0;
 }
 
 .tulip {
